@@ -3,7 +3,6 @@ schema_version: 1
 context:
   name: opentelemetry-instrumentation-crewai
   version: "0.64.0"
-  python_min: "3.10"
 
 package:
   name: ${{ name|lower }}
@@ -27,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - opentelemetry-api >=1.38.0,<2.0.0
     - opentelemetry-instrumentation >=0.59b0
-    - opentelemetry-semantic-conventions >=0.59b0
+    - opentelemetry-semantic-conventions >=0.63b1
     - opentelemetry-semantic-conventions-ai >=0.5.1,<0.6.0
 
 tests:
